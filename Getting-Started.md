@@ -1,5 +1,3 @@
-# Getting Started with Stylemate
-
 Stylemate is a lightweight, powerful CSS framework designed to simplify the creation of modern and responsive web designs. Whether you're building a personal project or integrating it into a large-scale application, Stylemate offers a wide range of utility classes to help you get the job done efficiently.
 
 ## Installation
