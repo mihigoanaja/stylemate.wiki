@@ -1,7 +1,3 @@
-### Stylemate Wiki - Home
-
----
-
 **Welcome to the official Stylemate Wiki!**
 
 Stylemate is a lightweight and powerful CSS framework that simplifies the process of creating modern, responsive web designs. This wiki serves as the primary documentation resource for using and contributing to the framework. Whether you're new to web development or a seasoned developer, Stylemate provides the tools and flexibility to build beautiful, functional websites with ease.
